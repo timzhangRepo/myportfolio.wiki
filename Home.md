@@ -2,6 +2,6 @@
 * Central gallery component for loading all albums 
 * Central router component for mounting and un-mounting component
 * Use of LifeCycle component including, componentDidUpdate, componentDidMount to reduce excessive lines of code. 
-Yes .webp used throughout the App
+* Yes .webp used throughout the App
 ![](https://github.com/timzhangRepo/myportfolio/blob/main/src/GitHub_Wiki/1.png)
 ![](https://github.com/timzhangRepo/myportfolio/blob/main/src/GitHub_Wiki/2.png)
