@@ -1,5 +1,5 @@
 # My Portfolio React 17.0.2 Web Application 
-### www.linkyongkai.com
+### www.linyongkai.com
 * Central gallery component for loading all albums 
 * Central router component for mounting and un-mounting component
 * Use of LifeCycle component including, componentDidUpdate, componentDidMount to reduce excessive lines of code. 
